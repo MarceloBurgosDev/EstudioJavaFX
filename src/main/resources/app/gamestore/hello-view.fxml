@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<HBox alignment="TOP_CENTER"
+      fx:controller="app.gamestore.controller.HelloController"
+      maxHeight="-Infinity" maxWidth="-Infinity" minHeight="700.0" minWidth="1000.0" prefHeight="400.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox maxHeight="600.0" minWidth="400.0" prefHeight="600.0" prefWidth="443.0" spacing="5.0">
+         <HBox.margin>
+            <Insets left="20.0" />
+         </HBox.margin>
+         <children>
+            <Label text="Codigo" />
+            <TextField fx:id="txtCodigo" maxWidth="400.0" />
+            <Label layoutX="30.0" layoutY="95.0" text="Genero" />
+            <ComboBox fx:id="comboGenero" prefWidth="150.0" />
+            <Label text="Titulo" />
+            <TextField fx:id="txtTitulo" layoutX="30.0" layoutY="27.0" maxWidth="400.0" />
+            <Label layoutX="10.0" layoutY="27.0" text="Precio" />
+            <TextField fx:id="txtPrecio" layoutX="30.0" layoutY="154.0" maxWidth="400.0" />
+            <Label layoutX="10.0" layoutY="44.0" text="Stock" />
+            <TextField fx:id="txtStock" layoutX="30.0" layoutY="179.0" maxWidth="400.0" />
+            <Label layoutX="10.0" layoutY="61.0" text="Disponible" />
+            <CheckBox fx:id="checkDispo" mnemonicParsing="false" text="CheckBox" />
+            <Label layoutX="10.0" layoutY="78.0" text="Plataforma" />
+            <ComboBox fx:id="comboPlataforma" layoutX="30.0" layoutY="69.0" prefWidth="150.0" />
+            <Button fx:id="btnCargar" mnemonicParsing="false" text="Cargar" onAction="#agregar"/>
+            <Button fx:id="btnActualizar" layoutX="30.0" layoutY="386.0" mnemonicParsing="false" text="Modificar" onAction="#modificar" />
+            <Button fx:id="btnLimpiar" layoutX="30.0" layoutY="416.0" mnemonicParsing="false" text="Limpiar" onAction="#limpiar" />
+             <Button fx:id="btnEliminar" layoutX="30.0" layoutY="416.0" mnemonicParsing="false" text="Eliminar" onAction="#deleteData" />
+             <Button fx:id="btnBuscar" layoutX="30.0" layoutY="416.0" mnemonicParsing="false" text="Buscar" onAction="#find" />
+         </children>
+         <padding>
+            <Insets left="20.0" top="20.0" />
+         </padding>
+      </VBox>
+      <VBox layoutX="10.0" layoutY="10.0" maxHeight="600.0" minWidth="400.0" prefHeight="600.0" prefWidth="511.0">
+         <children>
+            <TableView fx:id="tableView" prefHeight="200.0" prefWidth="477.0">
+              <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="57.0" text="Codigo" />
+                <TableColumn fx:id="colTitulo" text="Titulo" />
+                  <TableColumn fx:id="colPrecio" prefWidth="66.0" text="Precio" />
+                  <TableColumn fx:id="colGenero" prefWidth="59.0" text="Genero" />
+                  <TableColumn fx:id="colStock" prefWidth="96.0" text="Stock" />
+                  <TableColumn fx:id="colDispo" prefWidth="69.0" text="Disponibilidad" />
+                  <TableColumn fx:id="colPlataforma" prefWidth="98.0" text="Plataforma" />
+              </columns>
+            </TableView>
+             <TableView fx:id="tableView2" prefHeight="200.0" prefWidth="477.0">
+                 <columns>
+                     <TableColumn fx:id="colCodigo2" prefWidth="57.0" text="Codigo" />
+                     <TableColumn fx:id="colTitulo2" text="Titulo" />
+                     <TableColumn fx:id="colPrecio2" prefWidth="66.0" text="Precio" />
+                     <TableColumn fx:id="colGenero2" prefWidth="59.0" text="Genero" />
+                     <TableColumn fx:id="colStock2" prefWidth="96.0" text="Stock" />
+                     <TableColumn fx:id="colDispo2" prefWidth="69.0" text="Disponibilidad" />
+                     <TableColumn fx:id="colPlataforma2" prefWidth="98.0" text="Plataforma" />
+                 </columns>
+             </TableView>
+         </children>
+      </VBox>
+   </children>
+</HBox>
